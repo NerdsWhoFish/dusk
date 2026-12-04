@@ -2,7 +2,7 @@ name: release
 
 # Quill does the version, the branch guard, the tag, the image and the release.
 # Dusk ships a container and no binaries, so it names the `docker` publisher and
-# not GoReleaser (ADR-0021). The chart releases from NerdsWhoFish/charts.
+# not GoReleaser (ADR-0021). The chart releases from NerdsWhoFish/helm-charts.
 
 on:
   workflow_dispatch:
